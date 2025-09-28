@@ -1,0 +1,42 @@
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables'; // ở đây có $primary
+@import '~bootstrap/scss/mixins';
+
+.login-background {
+    height: 100vh;
+    background: linear-gradient(to top, #c9c9ff 50%, #9090fa 90%) no-repeat;
+
+    .login-container {
+        width: 400px;
+        background: #fff;
+
+        .login-content {
+            .icon-input {
+                position: absolute;
+                bottom: 10px;
+                left: 12px;
+                color: #6c757d;
+            }
+
+            .icon-password {
+                position: absolute;
+                bottom: 10px;
+                right: 12px;
+                cursor: pointer;
+                color: #6c757d;
+            }
+
+            .input-login {
+                height: 40px;
+                padding-left: 35px;
+            }
+
+            .forgot-password,
+            .sign-up {
+                text-decoration: none;
+                color: $primary; // tận dụng biến của Bootstrap
+                font-weight: 600;
+            }
+        }
+    }
+}
